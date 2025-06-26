@@ -1,0 +1,530 @@
+<html>
+<head>
+<title>COFFEE IN THE WORLD </title>
+</head>
+<body>
+
+<h1 style="color:FireBrick; text-align: center; text-shadow: 2px 2px 5px black;">COFFE IN THE WORLD</h1>
+
+
+<h3 style= text-align: center; text  color:grey; </h3> El mejor cafe del mundo</h3>
+<p>¡¡¡Disfruta de nuestros productos y servicios!!!</p>
+
+<img src="/C:/Users/Nilton/Desktop/Coffee/Imagenes/cafe_portada.jpg" width="50% height:50%"></img>
+
+<h2 style="color: black;" text align="center">BIENVENIDAS Y BIENVENIDOS...</h2>
+<p>Coffee in the World, les da la bienvenida a nuestra página, acá podrás encontrar la información que estas buscando con relación a los catalogos de nuestros productos y servicios. Todo relacionado con el mejor café del mundo. </p>
+
+<!-- Start Header/Navigation -->
+    <nav class="custom-navbar navbar navbar navbar-expand-md navbar-dark bg-dark" arial-label="The coffee in the world navigation bar">
+
+      <h3 style="color: darkblue;" text align:center;>COFFEE IN THE WORLD</h3>
+          <form>
+           <button type="submit" class="btn btn-terciary-hover-outline">La historia de nuestra empresa </button>
+              </form>   
+            
+            <form>
+           <button type="submit" class="btn btn-primary-hover-outline">Productos </button>
+              </form>  
+
+              <form>
+           <button type="submit" class="btn btn-primary-hover-outline">Servicios</button>
+              </form>  
+
+              <form>
+           <button type="submit" class="btn btn-primary-hover-outline">Contáctanos </button>
+              </form>          
+    </nav>
+    <!-- End Header/Navigation -->
+
+<!-- Start Hero Section -->
+      <div class="hero">
+        <div class="container">
+          <div class="row justify-content-between">
+            <div class="col-lg-5">
+              <div class="intro-excerpt">
+                <h1>Nuestra historia</h1>
+                <p class="mb-4">Disfruta de nuestros productos y servicios. Pero primero realiza un pequeño recorrido por nuestra historia, las ideas que hicieron posible lo que hoy conocemos como "THE COFFEE IN THE WORLD"</p>
+                
+                <p class="mb-4">"THE COFFEE IN THE WORLD" es un empredimiento familiar que fue construido con mucho amor y dedicación pensando siempre en la familia, en compartir con cada uno de sus integrantes momentos y experiencias inolvidables</p>
+
+                <p class="mb-4">Resaltamos siempre la interacción y dinámica familiar, un espacio en el cual podrás disfrutar con cada uno de ellos un momento agradable que quedará en tu recuerdo. </p>
+
+                <p class="mb-4">Todo empezó con el goce y disfrute del campo, del delicioso aroma del café, de las hermosas tradiciones Colombianas, de la maravillosa experiencia de compartir un desayuno, almuerzo, cena o merienda acompañada de un delicioso café y disfrutando de la mejor compañia, un familiar o amigo  </p>
+
+<img src="/C:/Users/Nilton/Desktop/Coffee/Imagenes/finca.jpg" width="40% height:40%"></img>
+
+                <p class="mb-4">Todas aquellas visitas al campo, a la finca y a la vivienda de nuestros abuelos, genero en la familia unos agradables momentos de paz y tranquilidad. Una idea natural de querer compartir con ustedes esta maravillosa experiencia. Además de brindarles un espacio de integración familiar  </p>
+
+                <p class="mb-4">Esta pequeña experiencia se transformo en lo que hoy conocemos como "The Coffee in the World" una maravillosa empresa que trabaja del lado de los campesinos brindandole a todos sus clientes el mejor aroma y sabor </p>
+
+<img src="/C:/Users/Nilton/Desktop/Coffee/Imagenes/cosecha.jpg" width="40% height:40%"></img>
+
+                <p class="mb-4">Es de esta forma que esta maravillosa experiencia nos llevo de un campo, una finca un lugar de descanso a un espacio mágico lleno de risas y compartir familiar  </p>
+
+<img src="/C:/Users/Nilton/Desktop/Coffee/Imagenes/cafe_con_leche.jpg" width="30% height:30%"></img>
+
+<!-- End Hero Section -->
+
+
+    
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2 style="color: darkblue;" text align="center">Ingreso de clientes registrados</h2>
+
+ 
+    <p class="mb-4">Esta es una sección para nuestros clientes registrados, quienes podrán acceder a ofertas y promociones exclusivas. Pero no te preocupes si no estas registrado puedes hacerlo </p>
+
+<form action="/action_page.php">
+  <label for="email">Escriba su correo:</label>
+  <input type="email" id="email" name="email">
+  
+</form>
+
+<form action="/action_page.php">
+  <label for="Contraseña">Contraseña:</label>
+  <input type="Contraseña" id="Contraseña" name="Contraseña">
+
+
+  <button type="submit" class="btn btn-primary-hover-outline">Ingresar</button>
+</form>
+
+</body>
+</html>
+
+<img src="/C:/Users/Nilton/Desktop/Coffee/Imagenes/ilustrativa.png" width="40% height:40%"></img>
+
+<h2 style="color: darkblue;" text align="center">Registrarme</h2>
+
+      <p class="mb-4">En esta sección podrás registrarte y tener acceso a nuestras ofertas exclusivas, a nuestra sección de productos seleccionados y a nuestros recorridos turisticos con acceso a un delicioso café </p>
+
+<form>
+                <div class="row">
+                  <div class="col-6">
+                    <div class="form-group">
+                      <label class="text-black" for="fname">Nombre</label>
+                      
+                      <input type="text" class="form-control" id="fname">
+                    </div>
+                  </div>
+                  <br>
+                      <br/>
+
+                  <div class="col-6">
+                    <div class="form-group">
+                      <label class="text-black" for="lname">Apellido</label>
+                      
+                      <input type="text" class="form-control" id="lname">
+                    </div>
+                  </div>
+                </div>
+                <br>
+                      <br/>
+                <div class="form-group">
+                  <label class="text-black" for="email">Correo electrónico</label>
+                  
+                  <input type="email" class="form-control" id="email">
+                </div>
+                <br>
+                      <br/>
+
+                <label class="text-black" for="fname">Municipio / Ciudad</label>
+                      
+                      <input type="text" class="form-control" id="fname">
+                      <br>
+                      <br/>
+
+                <label class="text-black" for="fname">Teléfono</label>
+                      
+                      <input type="text" class="form-control" id="fname">
+
+                      <br>
+                      <br/>
+
+                <div class="form-group mb-5">
+                  <label class="text-black" for="message">Mensaje</label>
+                  <br>
+                      <br/>
+
+                  <textarea name="" class="form-control" id="message" cols="30" rows="5"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary-hover-outline">Enviar Mensaje</button>
+              </form>
+
+
+<h2 style="color:FireBrick;" text align="center" >Revisar oferta disponible</h2>
+
+
+<h3 style="color: darkblue;" text align:center;>PRODUCTOS</h3>
+
+
+     <p class="mb-4"> A continuación, podrás encontrar una serie de productos relacionados con el café: café en grano, café instantaneo, café en saquitos, café express, café molido y café con leche. Te invitamos a disfrutar esta maravillosa experiencia, plasmada de aroma y sabor. </p>
+
+
+     <table>
+  <tr>
+    <th>Producto</th>
+    <th>descripción</th>
+    <th>valor</th>
+  </tr>
+  <tr>
+    <td>cafe en grano</td>
+    <td>250 gramos</td>
+    <td>20.000</td>
+  </tr>
+  <tr>
+    <td>cafe en grano</td>
+    <td>500 gramos</td>
+    <td>50.000</td>
+  </tr>
+  <tr>
+    <td>cafe en grano</td>
+    <td>1.000 gramos</td>
+    <td>30.000</td>
+  </tr>
+  <tr>
+    <td>cafe instantaneo</td>
+    <td>250 gramos</td>
+    <td>10.000</td>
+  </tr>
+  <tr>
+    <td>cafe instantaneo</td>
+    <td>500 gramos</td>
+    <td>40.000</td>
+  </tr>
+  <tr>
+    <td>cafe instantaneo</td>
+    <td>1.000 gramos</td>
+    <td>25.000</td>
+  </tr>
+<table>  
+
+   <p class="mb-4"> Te invitamos a observar y deleitarte con algunas imágenes de nuestros productos </p>
+
+<!-- Start Column 1 -->
+<div>
+<img src="/C:/Users/Nilton/Desktop/Coffee/imagenes/250grs.jpg" width="30% height:30%"></img>
+<button type="submit" class="btn btn-primary-hover-outline">250 gramos</button> 
+<div/>
+<!-- End Column 1 -->
+
+<!-- Start Column 2 -->
+<div>
+<img src="/C:/Users/Nilton/Desktop/Coffee/imagenes/500grs.jpg" width="30% height:30%"></img>
+<button type="submit" class="btn btn-primary-hover-outline">500 gramos</button> 
+<div/>
+<!-- End Column 2 -->
+
+<!-- Start Column 3 -->
+<div>
+<img src="/C:/Users/Nilton/Desktop/Coffee/imagenes/1000grs.jpg" width="30% height:30%"></img>
+<button type="submit" class="btn btn-primary-hover-outline">1000 gramos</button> 
+<div/>
+<!-- End Column 3 -->
+
+<!-- Start Column 4 -->
+<div>
+<img src="/C:/Users/Nilton/Desktop/Coffee/imagenes/cafe_instantaneo.png" width="30% height:30%"></img>
+<button type="submit" class="btn btn-primary-hover-outline">café instantáneo </button> 
+<div/>
+<!-- End Column 4 -->
+
+<!-- Start Column 5 -->
+<div>
+<img src="/C:/Users/Nilton/Desktop/Coffee/imagenes/cafe_en_saquito.jpg" width="30% height:30%"></img>
+<button type="submit" class="btn btn-primary-hover-outline">café en saquitos </button> 
+<div/>
+<!-- End Column 5 -->
+
+<!-- Start Column 6 -->
+<div>
+<img src="/C:/Users/Nilton/Desktop/Coffee/imagenes/cafe_express.jpg" width="30% height:30%"></img>
+<button type="submit" class="btn btn-primary-hover-outline">café express </button> 
+<div/>
+<!-- End Column 6 -->
+
+<!-- Start Column 7 -->
+<div>
+<img src="/C:/Users/Nilton/Desktop/Coffee/imagenes/cafe_grano.jpg" width="30% height:30%"></img>
+<button type="submit" class="btn btn-primary-hover-outline">café en grano </button> 
+<div/>
+<!-- End Column 7 -->
+
+<!-- Start Column 8 -->
+<div>
+<img src="/C:/Users/Nilton/Desktop/Coffee/imagenes/cafe_molido.jpg" width="30% height:30%"></img>
+<button type="submit" class="btn btn-primary-hover-outline">café molido </button> 
+<div/>
+<!-- End Column 8 -->
+
+<!-- Start Column 9 -->
+<div>
+<img src="/C:/Users/Nilton/Desktop/Coffee/imagenes/cafe_con_leche.jpg" width="30% height:30%"></img>
+<button type="submit" class="btn btn-primary-hover-outline">café con leche </button> 
+<div/>
+<!-- End Column 9 -->
+
+<h3 style="color: darkblue;" text align:center;>SERVICIOS</h3>
+
+<p>"Coffee in the World" te ofrece recorridos por los campos de cafe, donde podrás observar, recolectar, tostar y moler el mejor cafe. Allí tienes dos opciones a elegir una consiste en solo realizar el recorrido por los cafetales y observar el proceso y la segunda opción consiste en participar de las diferentes actividades que tenemos programadas para tí, esto incluye hacer un alto en el camino y recolectar los frutos de café, participar en el secado y tostado del café y finalmente preparar un delicioso café al lado de tus hijos, padres, familiares o amigos </p>
+
+<!-- Start Column 10 -->
+<div>
+<img src="/C:/Users/Nilton/Desktop/Coffee/imagenes/cafe_recorrido.jpg" width="30% height:30%"></img>
+
+<button type="submit" class="btn btn-primary-hover-outline"> Solo recorrido por el cultivo de café </button> 
+<div/>
+<!-- End Column 10 -->
+
+<p> "Cuando realizas el solo recorrido no podrás interactuar con el proceso de siembra, cosecha y recolección del cafe. Pero tendras la oportunidad de observar el proceso"</p>
+
+<h3 style="color:darkblue;" text align:center; >PARTICIPACIÓN EN TODAS LAS ACTIVIDADES</h3>
+
+<p> "Al participar de todas las actividades, puedes tener acceso al proceso de siembra, recolección y cosecha del café directamente desde los cultivos hasta disfrutar del delicioso aroma y sabor de nuestro café"</p>
+
+<!-- Start Column 10 -->
+
+
+<cuerpo>
+  <video width="320" height="240" controls>
+  <source src="Proceso.Mp4" type="video/mp4">
+  <source src="movie.ogg" type="video/ogg">
+  <video src="/C:/Users/Nilton/Desktop/Coffee/Proceso.Mp4" width="320% height:240%">
+
+</cuerpo>
+
+<button type="submit" class="btn btn-primary-hover-outline"> Participación en todas las actividades </button> 
+<div/>
+<!-- End Column 10 -->
+
+
+<h3 style="color:darkblue;"> Si ya estas listo/a te direccionaremos a tu carrito para proceder con la reserva o el pago </h3>
+
+<p>Los productos los debes pagar para poder ser enviados a tu domicilio o si lo prefieres puedes pasar por ellos a nuestra tienda. 
+  Los servicios si puedes separarlos y pagarlos por cuotas antes de la fecha del recorrido, existen diferentes ofertas, promociones y combos entre familiares y amigos para disfrutar de la mejor experiencia...</p>
+
+<h3 style="color:black;">Formas de pago </h3>
+
+<button type="button">Reservar</button>
+<button type="button">Pagar</button>
+
+<p> En los servicios te entregamos un tiquete de reserva en el cual puedes controlar cada uno de tus pagos, valor y cuotas pendientes. O también puedes obtener directamente la factura de compra después de haber completado el pago del servicio. </p>
+
+<button type="button">Tiquete de reserva</button>
+<button type="button">Factura de compra</button>
+
+<h3 style="color: black;" >FORMULARIO DE RESERVA Y/O VENTA</h3>
+
+<form>
+                <div class="row">
+                  <div class="col-6">
+                    <div class="form-group">
+                      <label class="text-black" for="fname">Nombre completo</label>
+                      
+                      <input type="text" class="form-control" id="fname">
+                    </div>
+                  </div>
+                  <br>
+                      <br/>
+
+                  <div class="col-6">
+                    <div class="form-group">
+                      <label class="text-black" for="lname">Correo electrónico</label>
+                      
+                      <input type="text" class="form-control" id="lname">
+                    </div>
+                  </div>
+                </div>
+                <br>
+                      <br/>
+                <div class="form-group">
+                  <label class="text-black" for="email">Teléfono</label>
+                  
+                  <input type="email" class="form-control" id="email">
+                </div>
+                <br>
+                      <br/>
+
+                <label class="text-black" for="fname">Ciudad / Municipio</label>
+                      
+                      <input type="text" class="form-control" id="fname">
+                      <br>
+                      <br/>
+
+                <label class="text-black" for="fname">Dirección</label>
+                      
+                      <input type="text" class="form-control" id="fname">
+
+                      <br>
+                      <br/>
+
+                <div class="form-group mb-5">
+                  <label class="text-black" for="message">Producto o servicio a adquirir</label>
+
+                  <input type="text" class="form-control" id="fname">
+
+                  <br>
+                      <br/>
+
+                      <textarea name="" class="form-control" id="message" cols="30" rows="5"></textarea>
+                </div> 
+
+
+                <button type="submit" class="btn btn-primary-hover-outline">Enviar Mensaje</button>
+              </form>
+
+     
+<h3 style="color:darkblue; text-align: center;"> No te preocupes estas en un lugar seguro. Ahora a disfrutar de una maravillosa experiencia por medio del aroma y sabor a café</h3>
+
+<img src="/C:/Users/Nilton/Desktop/Coffee/imagenes/cafe_instantaneo.png" width="30% height:30%"></img>
+
+<h3 style="color: black;" text align="center">SOLICITUD DE INFORMACIÓN</h3>
+
+<p>Tienes alguna inquietud, no dudes en contactarnos, envianos tu pregunta y uno de nuestros asesores te dará respuesta...</p>
+<form>
+                <div class="row">
+                  <div class="col-6">
+                    <div class="form-group">
+                      <label class="text-black" for="fname">Nombre Completo</label>
+                      
+                      <input type="text" class="form-control" id="fname">
+                    </div>
+                  </div>
+                  <br>
+                      <br/>
+
+                  <div class="col-6">
+                    <div class="form-group">
+                      <label class="text-black" for="lname">Producto o servicio sobre el cual desea obtener información</label>
+                      
+                      <input type="text" class="form-control" id="lname">
+                    </div>
+                  </div>
+                </div>
+                <br>
+                      <br/>
+                <div class="form-group">
+                  <label class="text-black" for="email">Correo electrónico</label>
+                  
+                  <input type="email" class="form-control" id="email">
+                </div>
+                <br>
+                      <br/>
+
+                <label class="text-black" for="fname">Es cliente nuevo o ya esta registrado</label>
+                      
+                      <input type="text" class="form-control" id="fname">
+                      <br>
+                      <br/>
+
+                <label class="text-black" for="fname">Teléfono</label>
+                      
+                      <input type="text" class="form-control" id="fname">
+
+                      <br>
+                      <br/>
+
+                <div class="form-group mb-5">
+                  <label class="text-black" for="message">Mensaje</label>
+                  <br>
+                      <br/>
+
+                  <textarea name="" class="form-control" id="message" cols="30" rows="5"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary-hover-outline">Enviar Mensaje</button>
+              </form>
+
+               <nav class="custom-navbar navbar navbar navbar-expand-md navbar-dark bg-dark" arial-label="The coffee in the world navigation bar">
+
+<h3 style="color:FireBrick;text-align: center;">INGRESO ADMINISTRADOR GENERAL  </h3>
+
+<form>
+  <label for="fname">Codigo empresarial:</label><br>
+  <input type="text" id="fname" name="fname"><br>
+  <label for="lname">Contraseña:</label><br>
+  <input type="text" id="lname" name="lname">
+     <input type="submit" value="Submit">
+</form>
+<h3 style="color:darkblue;">Verificación de disponibilidad</h3>
+<p>En esta sección podra actualizar la información, por medio de las siguientes funciones</p>
+            
+
+<button type="button">Ingresar nueva información</button>
+<button type="button">Revisar información existente</button>
+<button type="button">Actualizar</button>
+<button type="button">Descontar</button>
+<button type="button">Agregar</button>
+<button type="button">Modificar</button>
+<button type="button">Eliminar</button>
+
+<h3 style="color:darkblue;;">PRODUCTOS</h3>
+<p>En esta sección podrá cargar la información detallada con relación a cada uno de los productos. Esta información esta detallada de la siguiente forma </p>
+
+<button type="button">Referencia</button>
+<button type="button">Nombre</button>
+<button type="button">Detalle</button>
+<button type="button">Cantidad</button>
+
+ <h3>La información agregada se detalla en la siguiente tabla</h3>
+
+<table>
+  
+  <tr>
+    <td>cafe en grano 1000 grs</td>
+  </tr>
+  <tr>
+    <td>cafe en grano 500 grs</td>
+  </tr>
+  <tr>
+    <td>cafe en grano 250 grs</td>
+  </tr>
+  <tr>
+    <td>cafe instantaneo 250 grs</td>
+  </tr>
+  <tr>
+    <td>cafe instantaneo 500 grs</td>
+  </tr>
+  <tr>
+    <td>cafe instantaneo 1000 grs</td>
+  </tr>
+<table>  
+
+
+<h3 style="color:darkblue; ">SERVICIOS</h3>
+
+<p> Los servicios incluyen solo recorrido o participación en todas las actividades y la información a ingresar es la siguiente </p>
+
+<button type="button">Referencia</button>
+<button type="button">Descripción</button>
+<button type="button">Recorrido</button>
+<button type="button">Participación en todas las actividades</button>
+<button type="button">Número de participantes</button>
+<button type="button">Edades</button>
+
+<h3 style="color:darkblue; ">SOLICITUDES RECIBIDAS </h3>
+
+<p> Aca podras revisar cada una de las solicitudes de información que ingresaron al sistema </p>
+
+          <form>
+           <button type="submit" class="btn btn-terciary-hover-outline">Solicitud No 1</button>
+              </form> 
+        
+            <form>
+           <button type="submit" class="btn btn-primary-hover-outline">Solicitud No 2 </button>
+              </form>  
+
+              <form>
+           <button type="submit" class="btn btn-primary-hover-outline">Solicitud No 3 </button>
+              </form>  
+
+              <form>
+           <button type="submit" class="btn btn-primary-hover-outline">Solicitud No 4 </button>
+              </form>     
+        
+<h3 style= "color: firebrick; text-align: center;" >QUE TENGAS UN MARAVILLOSO DIA </h3>
+
+<img src="/C:/Users/Nilton/Desktop/Coffee/imagenes/ilustracion.png" width="30% height:30%"></img> 
