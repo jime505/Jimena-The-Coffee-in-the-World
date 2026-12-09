@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>COFFEE IN THE WORLD</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+  <header class="encabezado">
+    <h1 class="titulo-principal">COFFEE IN THE WORLD</h1>
+    <h3 class="subtitulo">El mejor café del mundo</h3>
+    <p class="destacado">¡¡¡Disfruta de nuestros productos y servicios!!!</p>
+
+    <img
+      src="{{ url_for('static', filename='images/cafe_portada.jpg') }}"
+      alt="Portada Coffee in the World"
+      class="img-portada"
+    >
+
+    <h2 class="titulo-secundario">BIENVENIDAS Y BIENVENIDOS...</h2>
+    <p>
+      Coffee in the World, les da la bienvenida a nuestra página, acá podrás encontrar
+      la información que estás buscando con relación a los catálogos de nuestros
+      productos y servicios. Todo relacionado con el mejor café del mundo.
+    </p>
+
+    <nav class="navbar" aria-label="Barra de navegación principal">
+      <h3 class="marca-nav">COFFEE IN THE WORLD</h3>
+      <div class="nav-acciones">
+        <a href="#historia" class="btn">La historia de nuestra empresa</a>
+        <a href="#productos" class="btn">Productos</a>
+        <a href="#servicios" class="btn">Servicios</a>
+        <a href="#contacto" class="btn">Contáctanos</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="contenedor">
+    {% if mensaje_enviado %}
+      <div class="alerta-exito">{{ mensaje_enviado }}</div>
+    {% endif %}
+
+    <!-- Historia -->
+    <section id="historia" class="seccion hero">
+      <h2 class="titulo-seccion">Nuestra historia</h2>
+      <p>
+        Disfruta de nuestros productos y servicios. Pero primero realiza un pequeño
+        recorrido por nuestra historia, las ideas que hicieron posible lo que hoy
+        conocemos como "THE COFFEE IN THE WORLD".
+      </p>
+      <p>
+        "THE COFFEE IN THE WORLD" es un emprendimiento familiar que fue construido con
+        mucho amor y dedicación pensando siempre en la familia, en compartir con cada
+        uno de sus integrantes momentos y experiencias inolvidables.
+      </p>
+      <p>
+        Resaltamos siempre la interacción y dinámica familiar, un espacio en el cual
+        podrás disfrutar con cada uno de ellos un momento agradable que quedará en tu
+        recuerdo.
+      </p>
+      <p>
+        Todo empezó con el goce y disfrute del campo, del delicioso aroma del café, de
+        las hermosas tradiciones colombianas, de la maravillosa experiencia de
+        compartir un desayuno, almuerzo, cena o merienda acompañada de un delicioso
+        café y disfrutando de la mejor compañía, un familiar o amigo.
+      </p>
+
+      <img
+        src="{{ url_for('static', filename='images/finca.jpg') }}"
+        alt="Finca cafetera"
+        class="img-historia"
+      >
+
+      <p>
+        Todas aquellas visitas al campo, a la finca y a la vivienda de nuestros
+        abuelos, generaron en la familia unos agradables momentos de paz y
+        tranquilidad. Una idea natural de querer compartir con ustedes esta
+        maravillosa experiencia, además de brindarles un espacio de integración
+        familiar.
+      </p>
+      <p>
+        Esta pequeña experiencia se transformó en lo que hoy conocemos como "The
+        Coffee in the World", una maravillosa empresa que trabaja del lado de los
+        campesinos brindándole a todos sus clientes el mejor aroma y sabor.
+      </p>
+
+      <img
+        src="{{ url_for('static', filename='images/cosecha.jpg') }}"
+        alt="Cosecha de café"
+        class="img-historia"
+      >
+
+      <p>
+        Es de esta forma que esta maravillosa experiencia nos llevó de un campo, una
+        finca y un lugar de descanso a un espacio mágico lleno de risas y compartir
+        familiar.
+      </p>
+
+      <img
+        src="{{ url_for('static', filename='images/cafe_con_leche.jpg') }}"
+        alt="Café con leche"
+        class="img-pequena"
+      >
+    </section>
+
+    <!-- Ingreso clientes -->
+    <section id="ingreso" class="seccion">
+      <h2 class="titulo-seccion">Ingreso de clientes registrados</h2>
+      <p>
+        Esta es una sección para nuestros clientes registrados, quienes podrán acceder a
+        ofertas y promociones exclusivas. Pero no te preocupes si no estás registrado:
+        puedes hacerlo.
+      </p>
+
+      <form action="/" method="post" class="formulario">
+        <div class="campo">
+          <label for="login_email">Escriba su correo:</label>
+          <input type="email" id="login_email" name="login_email" required>
+        </div>
+
+        <div class="campo">
+          <label for="login_password">Contraseña:</label>
+          <input type="password" id="login_password" name="login_password" required>
+        </div>
+
+        <button type="submit" class="btn">Ingresar</button>
+      </form>
+
+      <img
+        src="{{ url_for('static', filename='images/ilustrativa.png') }}"
+        alt="Ilustración clientes"
+        class="img-historia"
+      >
+    </section>
+
+    <!-- Registro -->
+    <section id="registro" class="seccion">
+      <h2 class="titulo-seccion">Registrarme</h2>
+      <p>
+        En esta sección podrás registrarte y tener acceso a nuestras ofertas
+        exclusivas, a nuestra sección de productos seleccionados y a nuestros
+        recorridos turísticos con acceso a un delicioso café.
+      </p>
+
+      <form action="/" method="post" class="formulario">
+        <div class="fila-dos">
+          <div class="campo">
+            <label for="reg_nombre">Nombre</label>
+            <input type="text" id="reg_nombre" name="reg_nombre">
+          </div>
+          <div class="campo">
+            <label for="reg_apellido">Apellido</label>
+            <input type="text" id="reg_apellido" name="reg_apellido">
+          </div>
+        </div>
+
+        <div class="campo">
+          <label for="reg_email">Correo electrónico</label>
+          <input type="email" id="reg_email" name="reg_email">
+        </div>
+
+        <div class="campo">
+          <label for="reg_ciudad">Municipio / Ciudad</label>
+          <input type="text" id="reg_ciudad" name="reg_ciudad">
+        </div>
+
+        <div class="campo">
+          <label for="reg_telefono">Teléfono</label>
+          <input type="text" id="reg_telefono" name="reg_telefono">
+        </div>
+
+        <div class="campo">
+          <label for="reg_mensaje">Mensaje</label>
+          <textarea id="reg_mensaje" name="reg_mensaje" cols="30" rows="5"></textarea>
+        </div>
+
+        <button type="submit" class="btn">Enviar Mensaje</button>
+      </form>
+    </section>
+
+    <!-- Productos -->
+    <section id="productos" class="seccion">
+      <h2 class="titulo-alerta">Revisar oferta disponible</h2>
+      <h3 class="titulo-seccion">PRODUCTOS</h3>
+      <p>
+        A continuación, podrás encontrar una serie de productos relacionados con el
+        café: café en grano, café instantáneo, café en saquitos, café express, café
+        molido y café con leche. Te invitamos a disfrutar esta maravillosa
+        experiencia, plasmada de aroma y sabor.
+      </p>
+
+      <table class="tabla">
+        <thead>
+          <tr>
+            <th>Producto</th>
+            <th>Descripción</th>
+            <th>Valor</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Café en grano</td>
+            <td>250 gramos</td>
+            <td>20.000</td>
+          </tr>
+          <tr>
+            <td>Café en grano</td>
+            <td>500 gramos</td>
+            <td>50.000</td>
+          </tr>
+          <tr>
+            <td>Café en grano</td>
+            <td>1.000 gramos</td>
+            <td>30.000</td>
+          </tr>
+          <tr>
+            <td>Café instantáneo</td>
+            <td>250 gramos</td>
+            <td>10.000</td>
+          </tr>
+          <tr>
+            <td>Café instantáneo</td>
+            <td>500 gramos</td>
+            <td>40.000</td>
+          </tr>
+          <tr>
+            <td>Café instantáneo</td>
+            <td>1.000 gramos</td>
+            <td>25.000</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>
+        Te invitamos a observar y deleitarte con algunas imágenes de nuestros
+        productos.
+      </p>
+
+      <div class="galeria">
+        <div class="tarjeta-producto">
+          <img src="{{ url_for('static', filename='images/250grs.jpg') }}" alt="Presentación 250 gramos">
+          <button type="button" class="btn">250 gramos</button>
+        </div>
+
+        <div class="tarjeta-producto">
+          <img src="{{ url_for('static', filename='images/500grs.jpg') }}" alt="Presentación 500 gramos">
+          <button type="button" class="btn">500 gramos</button>
+        </div>
+
+        <div class="tarjeta-producto">
+          <img src="{{ url_for('static', filename='images/1000grs.jpg') }}" alt="Presentación 1000 gramos">
+          <button type="button" class="btn">1000 gramos</button>
+        </div>
+
+        <div class="tarjeta-producto">
+          <img src="{{ url_for('static', filename='images/cafe_instantaneo.png') }}" alt="Café instantáneo">
+          <button type="button" class="btn">Café instantáneo</button>
+        </div>
+
+        <div class="tarjeta-producto">
+          <img src="{{ url_for('static', filename='images/cafe_en_saquito.jpg') }}" alt="Café en saquitos">
+          <button type="button" class="btn">Café en saquitos</button>
+        </div>
+
+        <div class="tarjeta-producto">
+          <img src="{{ url_for('static', filename='images/cafe_express.jpg') }}" alt="Café express">
+          <button type="button" class="btn">Café express</button>
+        </div>
+
+        <div class="tarjeta-producto">
+          <img src="{{ url_for('static', filename='images/cafe_grano.jpg') }}" alt="Café en grano">
+          <button type="button" class="btn">Café en grano</button>
+        </div>
+
+        <div class="tarjeta-producto">
+          <img src="{{ url_for('static', filename='images/cafe_molido.jpg') }}" alt="Café molido">
+          <button type="button" class="btn">Café molido</button>
+        </div>
+
+        <div class="tarjeta-producto">
+          <img src="{{ url_for('static', filename='images/cafe_con_leche.jpg') }}" alt="Café con leche">
+          <button type="button" class="btn">Café con leche</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="seccion">
+      <h3 class="titulo-seccion">SERVICIOS</h3>
+      <p>
+        "Coffee in the World" te ofrece recorridos por los campos de café, donde
+        podrás observar, recolectar, tostar y moler el mejor café. Allí tienes dos
+        opciones a elegir: una consiste en solo realizar el recorrido por los
+        cafetales y observar el proceso, y la segunda opción consiste en participar
+        de las diferentes actividades programadas, incluyendo recolectar los frutos de
+        café, participar en el secado y tostado y preparar un delicioso café en
+        familia o con amigos.
+      </p>
+
+      <div class="tarjeta-producto">
+        <img src="{{ url_for('static', filename='images/cafe_recorrido.jpg') }}" alt="Recorrido por el cultivo de café">
+        <button type="button" class="btn">Solo recorrido por el cultivo de café</button>
+      </div>
+
+      <p>
+        "Cuando realizas el solo recorrido no podrás interactuar con el proceso de
+        siembra, cosecha y recolección del café, pero tendrás la oportunidad de
+        observar el proceso."
+      </p>
+
+      <h3 class="titulo-seccion">PARTICIPACIÓN EN TODAS LAS ACTIVIDADES</h3>
+      <p>
+        "Al participar de todas las actividades, puedes tener acceso al proceso de
+        siembra, recolección y cosecha del café directamente desde los cultivos hasta
+        disfrutar del delicioso aroma y sabor de nuestro café."
+      </p>
+
+      <div class="video-bloque">
+        <video width="320" height="240" controls>
+          <source src="{{ url_for('static', filename='videos/Proceso.Mp4') }}" type="video/mp4">
+          Tu navegador no soporta la reproducción de video.
+        </video>
+        <div>
+          <button type="button" class="btn">Participación en todas las actividades</button>
+        </div>
+      </div>
+
+      <h3 class="titulo-seccion">
+        Si ya estás listo/a te direccionaremos a tu carrito para proceder con la reserva o el pago
+      </h3>
+      <p>
+        Los productos los debes pagar para poder ser enviados a tu domicilio o si lo
+        prefieres puedes pasar por ellos a nuestra tienda. Los servicios sí puedes
+        separarlos y pagarlos por cuotas antes de la fecha del recorrido; existen
+        diferentes ofertas, promociones y combos entre familiares y amigos para
+        disfrutar de la mejor experiencia.
+      </p>
+
+      <h3 class="titulo-oscuro">Formas de pago</h3>
+      <div class="grupo-botones">
+        <button type="button" class="btn">Reservar</button>
+        <button type="button" class="btn">Pagar</button>
+      </div>
+
+      <p>
+        En los servicios te entregamos un tiquete de reserva en el cual puedes
+        controlar cada uno de tus pagos, valor y cuotas pendientes, o también puedes
+        obtener directamente la factura de compra después de haber completado el pago.
+      </p>
+
+      <div class="grupo-botones">
+        <button type="button" class="btn">Tiquete de reserva</button>
+        <button type="button" class="btn">Factura de compra</button>
+      </div>
+
+      <h3 class="titulo-oscuro">FORMULARIO DE RESERVA Y/O VENTA</h3>
+      <form action="/" method="post" class="formulario">
+        <div class="fila-dos">
+          <div class="campo">
+            <label for="res_nombre">Nombre completo</label>
+            <input type="text" id="res_nombre" name="res_nombre">
+          </div>
+          <div class="campo">
+            <label for="res_email">Correo electrónico</label>
+            <input type="email" id="res_email" name="res_email">
+          </div>
+        </div>
+
+        <div class="campo">
+          <label for="res_telefono">Teléfono</label>
+          <input type="text" id="res_telefono" name="res_telefono">
+        </div>
+
+        <div class="campo">
+          <label for="res_ciudad">Ciudad / Municipio</label>
+          <input type="text" id="res_ciudad" name="res_ciudad">
+        </div>
+
+        <div class="campo">
+          <label for="res_direccion">Dirección</label>
+          <input type="text" id="res_direccion" name="res_direccion">
+        </div>
+
+        <div class="campo">
+          <label for="res_item">Producto o servicio a adquirir</label>
+          <input type="text" id="res_item" name="res_item">
+        </div>
+
+        <div class="campo">
+          <label for="res_mensaje">Detalles adicionales</label>
+          <textarea id="res_mensaje" name="res_mensaje" cols="30" rows="5"></textarea>
+        </div>
+
+        <button type="submit" class="btn">Enviar Mensaje</button>
+      </form>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="seccion">
+      <h3 class="titulo-seccion centrado">
+        No te preocupes, estás en un lugar seguro. Ahora a disfrutar de una maravillosa
+        experiencia por medio del aroma y sabor a café
+      </h3>
+
+      <img
+        src="{{ url_for('static', filename='images/cafe_instantaneo.png') }}"
+        alt="Café instantáneo"
+        class="img-pequena"
+      >
+
+      <h3 class="titulo-oscuro centrado">SOLICITUD DE INFORMACIÓN</h3>
+      <p>
+        ¿Tienes alguna inquietud? No dudes en contactarnos, envíanos tu pregunta y uno
+        de nuestros asesores te dará respuesta.
+      </p>
+
+      <form action="/" method="post" class="formulario">
+        <div class="fila-dos">
+          <div class="campo">
+            <label for="info_nombre">Nombre Completo</label>
+            <input type="text" id="info_nombre" name="info_nombre">
+          </div>
+          <div class="campo">
+            <label for="info_item">Producto o servicio sobre el cual desea obtener información</label>
+            <input type="text" id="info_item" name="info_item">
+          </div>
+        </div>
+
+        <div class="campo">
+          <label for="info_email">Correo electrónico</label>
+          <input type="email" id="info_email" name="info_email">
+        </div>
+
+        <div class="campo">
+          <label for="info_cliente">¿Es cliente nuevo o ya está registrado?</label>
+          <input type="text" id="info_cliente" name="info_cliente">
+        </div>
+
+        <div class="campo">
+          <label for="info_telefono">Teléfono</label>
+          <input type="text" id="info_telefono" name="info_telefono">
+        </div>
+
+        <div class="campo">
+          <label for="info_mensaje">Mensaje</label>
+          <textarea id="info_mensaje" name="info_mensaje" cols="30" rows="5"></textarea>
+        </div>
+
+        <button type="submit" class="btn">Enviar Mensaje</button>
+      </form>
+    </section>
+
+    <!-- Administración -->
+    <section id="admin" class="seccion panel-admin">
+      <h3 class="titulo-alerta centrado">INGRESO ADMINISTRADOR GENERAL</h3>
+
+      <form action="/" method="post" class="formulario">
+        <div class="campo">
+          <label for="admin_codigo">Código empresarial:</label>
+          <input type="text" id="admin_codigo" name="admin_codigo">
+        </div>
+        <div class="campo">
+          <label for="admin_password">Contraseña:</label>
+          <input type="password" id="admin_password" name="admin_password">
+        </div>
+        <button type="submit" class="btn">Ingresar</button>
+      </form>
+
+      <h3 class="titulo-seccion">Verificación de disponibilidad</h3>
+      <p>En esta sección podrás actualizar la información por medio de las siguientes funciones:</p>
+      <div class="grupo-botones">
+        <button type="button" class="btn">Ingresar nueva información</button>
+        <button type="button" class="btn">Revisar información existente</button>
+        <button type="button" class="btn">Actualizar</button>
+        <button type="button" class="btn">Descontar</button>
+        <button type="button" class="btn">Agregar</button>
+        <button type="button" class="btn">Modificar</button>
+        <button type="button" class="btn">Eliminar</button>
+      </div>
+
+      <h3 class="titulo-seccion">PRODUCTOS</h3>
+      <p>
+        En esta sección podrás cargar la información detallada con relación a cada uno
+        de los productos.
+      </p>
+      <div class="grupo-botones">
+        <button type="button" class="btn">Referencia</button>
+        <button type="button" class="btn">Nombre</button>
+        <button type="button" class="btn">Detalle</button>
+        <button type="button" class="btn">Cantidad</button>
+      </div>
+
+      <h3>La información agregada se detalla en la siguiente tabla</h3>
+      <table class="tabla">
+        <thead>
+          <tr>
+            <th>Producto registrado</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Café en grano 1000 grs</td></tr>
+          <tr><td>Café en grano 500 grs</td></tr>
+          <tr><td>Café en grano 250 grs</td></tr>
+          <tr><td>Café instantáneo 250 grs</td></tr>
+          <tr><td>Café instantáneo 500 grs</td></tr>
+          <tr><td>Café instantáneo 1000 grs</td></tr>
+        </tbody>
+      </table>
+
+      <h3 class="titulo-seccion">SERVICIOS</h3>
+      <p>
+        Los servicios incluyen solo recorrido o participación en todas las actividades y
+        la información a ingresar es la siguiente:
+      </p>
+      <div class="grupo-botones">
+        <button type="button" class="btn">Referencia</button>
+        <button type="button" class="btn">Descripción</button>
+        <button type="button" class="btn">Recorrido</button>
+        <button type="button" class="btn">Participación en todas las actividades</button>
+        <button type="button" class="btn">Número de participantes</button>
+        <button type="button" class="btn">Edades</button>
+      </div>
+
+      <h3 class="titulo-seccion">SOLICITUDES RECIBIDAS</h3>
+      <p>Acá podrás revisar cada una de las solicitudes de información que ingresaron al sistema:</p>
+      <div class="grupo-botones">
+        <button type="button" class="btn">Solicitud No 1</button>
+        <button type="button" class="btn">Solicitud No 2</button>
+        <button type="button" class="btn">Solicitud No 3</button>
+        <button type="button" class="btn">Solicitud No 4</button>
+      </div>
+
+      <h3 class="titulo-alerta centrado">QUE TENGAS UN MARAVILLOSO DÍA</h3>
+
+      <img
+        src="{{ url_for('static', filename='images/ilustracion.png') }}"
+        alt="Ilustración final"
+        class="img-pequena"
+      >
+    </section>
+  </main>
+</body>
+</html>
