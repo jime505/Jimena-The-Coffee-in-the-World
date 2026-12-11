@@ -1,0 +1,287 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Coffee in the World</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">☕ The Coffee in the World</div>
+        <nav id="nav-actions">
+            <button type="button" class="btn-outline" onclick="mostrarVista('vista-inicio')">Inicio / Acceso</button>
+            <button type="button" class="btn-outline" onclick="mostrarVista('vista-consultas')">Consultas</button>
+            <button type="button" id="btn-cerrar-sesion" class="btn-danger hidden" onclick="cerrarSesion()">Cerrar Sesión</button>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <!-- 1. VISTA INICIO -->
+        <section id="vista-inicio" class="vista activa">
+            <div class="hero">
+                <h1>El mejor café del mundo, directo a tu taza</h1>
+                <p>Selecciona tu perfil para ingresar a la plataforma</p>
+            </div>
+
+            <div class="auth-grid">
+                <div class="card">
+                    <h2>Ingreso Clientes</h2>
+                    <form id="form-login-cliente">
+                        <label>Correo Electrónico</label>
+                        <input type="email" id="login-cli-email" required placeholder="cliente@correo.com">
+                        
+                        <label>Contraseña</label>
+                        <input type="password" id="login-cli-pass" required placeholder="1234">
+                        
+                        <button type="submit" class="btn-primary full-width mt-1">Ingresar como Cliente</button>
+                    </form>
+                    <p class="text-center mt-1">¿No tienes cuenta? <a href="javascript:void(0)" onclick="toggleRegistro()">Regístrate aquí</a></p>
+
+                    <form id="form-registro-cliente" class="hidden mt-2 border-top">
+                        <h3>Registro de Nuevo Cliente</h3>
+                        <label>Nombre Completo</label>
+                        <input type="text" id="reg-nombre" required>
+                        
+                        <label>Teléfono</label>
+                        <input type="tel" id="reg-telefono" required>
+                        
+                        <label>Dirección</label>
+                        <input type="text" id="reg-direccion" required>
+                        
+                        <label>Correo Electrónico</label>
+                        <input type="email" id="reg-email" required>
+                        
+                        <label>Contraseña</label>
+                        <input type="password" id="reg-pass" required>
+                        
+                        <button type="button" class="btn-secondary full-width mt-1" onclick="registrarCliente()">Crear Cuenta</button>
+                    </form>
+                </div>
+
+                <div class="card admin-card">
+                    <h2>Administrador General</h2>
+                    <p class="subtitle">Acceso exclusivo para gestión empresarial</p>
+                    <form id="form-login-admin">
+                        <label>Código Empresarial</label>
+                        <input type="text" id="admin-codigo" required placeholder="ADMIN2026">
+                        
+                        <label>Contraseña</label>
+                        <input type="password" id="admin-pass" required placeholder="1234">
+                        
+                        <button type="submit" class="btn-dark full-width mt-1">Ingresar al Panel</button>
+                    </form>
+                    <small class="hint">Demo: Código <b>ADMIN2026</b> / Pass: <b>1234</b></small>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. VISTA ADMIN -->
+        <section id="vista-admin" class="vista hidden">
+            <div class="section-header">
+                <h2>Panel de Administrador General</h2>
+                <p>Gestión de base de datos de clientes y oferta disponible</p>
+            </div>
+
+            <div class="card mb-2">
+                <h3>Base de Datos de Clientes Registrados</h3>
+                <div class="table-responsive">
+                    <table id="tabla-clientes">
+                        <thead>
+                            <tr>
+                                <th>Nombre Completo</th>
+                                <th>Teléfono</th>
+                                <th>Dirección</th>
+                                <th>Correo</th>
+                                <th>Estado</th>
+                                <th>Acción</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Gestión de Oferta Disponible (Agregar Producto/Servicio)</h3>
+                <form id="form-agregar-oferta" class="grid-form">
+                    <div>
+                        <label>Tipo</label>
+                        <select id="oferta-tipo">
+                            <option value="producto">Producto (Café)</option>
+                            <option value="servicio">Servicio (Experiencia/Cata)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label>Nombre</label>
+                        <input type="text" id="oferta-nombre" required placeholder="Ej: Café Geisha Especial">
+                    </div>
+                    <div>
+                        <label>Presentación (Gramos / Detalle)</label>
+                        <input type="text" id="oferta-gramos" required placeholder="Ej: 500g o 2 Horas">
+                    </div>
+                    <div>
+                        <label>Precio ($ COP)</label>
+                        <input type="number" id="oferta-precio" required placeholder="45000">
+                    </div>
+                    <div class="full-span">
+                        <label>URL de Imagen</label>
+                        <input type="url" id="oferta-img" value="https://images.unsplash.com/photo-1559525839-b184a4d698c7?w=400" required>
+                    </div>
+
+                    <div class="full-span">
+                        <button type="submit" class="btn-primary">Agregar a la Oferta</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- 3. VISTA CLIENTE -->
+        <section id="vista-cliente" class="vista hidden">
+            <div class="welcome-bar">
+                <h2 id="saludo-cliente">Bienvenido/a</h2>
+                <div class="category-buttons">
+                    <button type="button" class="btn-cat active" onclick="filtrarCatalogo('producto', this)">📦 Productos (Café)</button>
+                    <button type="button" class="btn-cat" onclick="filtrarCatalogo('servicio', this)">✨ Servicios</button>
+                </div>
+            </div>
+
+            <div id="grid-catalogo" class="catalog-grid"></div>
+
+            <div class="checkout-bar">
+                <div class="total-preview">
+                    <span>Total Seleccionado:</span>
+                    <strong id="total-seleccionado">$0</strong>
+                </div>
+                <div class="action-buttons">
+                    <button type="button" class="btn-secondary" onclick="iniciarProceso('reserva')">📅 Reservar</button>
+                    <button type="button" class="btn-primary" onclick="iniciarProceso('venta')">💳 Pagar</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. VISTA CONSULTAS -->
+        <section id="vista-consultas" class="vista hidden">
+            <div class="card max-w-600 mx-auto">
+                <h2>Realizar Consulta</h2>
+                <p>¿Tienes dudas sobre algún producto o servicio? Escríbenos.</p>
+                <form id="form-consultas">
+                    <label>Nombre Completo</label>
+                    <input type="text" id="cons-nombre" required>
+                    
+                    <label>Número de Contacto</label>
+                    <input type="tel" id="cons-telefono" required>
+                    
+                    <label>Correo Electrónico</label>
+                    <input type="email" id="cons-email" required>
+                    
+                    <label>Servicio o Producto a Consultar</label>
+                    <textarea id="cons-detalle" rows="4" required placeholder="Escribe aquí tu inquietud..."></textarea>
+                    
+                    <button type="submit" class="btn-primary full-width mt-1">Enviar Información</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- MODAL FACTURA -->
+    <div id="modal-factura" class="modal hidden">
+        <div class="modal-content" id="area-imprimir-factura">
+            <span class="close-btn no-print" onclick="cerrarModales()">&times;</span>
+            <div class="invoice-header">
+                <h2>☕ The Coffee in the World</h2>
+                <p><strong>FACTURA DE COMPRA</strong></p>
+            </div>
+            <table class="invoice-table">
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Cant.</th>
+                        <th>Valor Unit.</th>
+                        <th>Subtotal</th>
+                    </tr>
+                </thead>
+                <tbody id="detalle-factura-body"></tbody>
+            </table>
+<div class="invoice-total">
+                <h3>Total a Pagar: <span id="factura-total-valor">$0</span></h3>
+            </div>
+            <div class="modal-actions no-print">
+                <button type="button" class="btn-outline" onclick="imprimirElemento()">🖨️ Imprimir Factura</button>
+                <button type="button" class="btn-primary" onclick="abrirFormularioDatos('venta')">Continuar al Pago ➔</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-formulario-datos" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn" onclick="cerrarModales()">&times;</span>
+            <h2 id="titulo-form-datos">Datos de Facturación</h2>
+            <form id="form-datos-transaccion">
+                <label>Nombre Completo</label>
+                <input type="text" id="trans-nombre" required>
+                <label>Documento de Identidad</label>
+                <input type="text" id="trans-documento" required>
+                <label>Correo Electrónico</label>
+                <input type="email" id="trans-email" required>
+                <label>Número de Teléfono</label>
+                <input type="tel" id="trans-telefono" required>
+                <label>Fecha de uso de los servicios o productos</label>
+                <input type="date" id="trans-fecha" required>
+                <label>Medio por el cual desea ser contactado</label>
+                <select id="trans-contacto" required>
+                    <option value="WhatsApp">WhatsApp</option>
+                    <option value="Llamada Telefónica">Llamada Telefónica</option>
+                    <option value="Correo Electrónico">Correo Electrónico</option>
+                </select>
+                <button type="submit" class="btn-primary full-width mt-1">Enviar Información</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="modal-medios-pago" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn" onclick="cerrarModales()">&times;</span>
+            <h2>Selecciona tu Medio de Pago</h2>
+            <p>Total a cancelar: <strong id="pago-total-final">$0</strong></p>
+            <div class="payment-methods">
+                <button type="button" class="pay-btn" onclick="finalizarPago('Tarjeta de Crédito / Débito')">💳 Tarjeta de Crédito / Débito</button>
+                <button type="button" class="pay-btn" onclick="finalizarPago('PSE / Transferencia Bancaria')">🏦 PSE / Transferencia Bancaria</button>
+                <button type="button" class="pay-btn" onclick="finalizarPago('Nequi / Daviplata')">📱 Nequi / Daviplata</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-tiquete-reserva" class="modal hidden">
+        <div class="modal-content" id="area-imprimir-reserva">
+            <span class="close-btn no-print" onclick="cerrarModales()">&times;</span>
+            <div class="invoice-header">
+                <h2>☕ The Coffee in the World</h2>
+                <p><strong>TIQUETE DE RESERVA</strong></p>
+            </div>
+            <div class="ticket-info">
+                <p><strong>Cliente:</strong> <span id="res-cliente-nombre"></span></p>
+                <p><strong>Fecha de Uso:</strong> <span id="res-fecha-uso"></span></p>
+                <p><strong>Contacto vía:</strong> <span id="res-medio-contacto"></span></p>
+                <hr>
+                <div id="res-lista-productos"></div>
+                <hr>
+                <p><strong>Total de la Factura:</strong> <span id="res-total-factura">$0</span></p>
+                <p><strong>Valor a Reservar (50%):</strong> <span id="res-valor-reservar">$0</span></p>
+                <p class="highlight-abono"><strong>Valor a Abonar Hoy (30%):</strong> <span id="res-valor-abonar">$0</span></p>
+            </div>
+            <div class="modal-actions no-print">
+                <button type="button" class="btn-primary full-width" onclick="imprimirElemento()">🖨️ Imprimir Tiquete de Reserva</button>
+            </div>
+        </div>
+    </div>
+
+<script src="js/app.js?v=2"></script>
+</body>
+</html>
